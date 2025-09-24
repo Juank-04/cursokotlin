@@ -29,8 +29,8 @@
 }*/
 
 /*fun main () {
-    val nombre = "Julian "
-    val apellido = "Carvajal"
+    val nombre = "JUAN"
+    val apellido = "PALACIOS"
     val combinar = nombre + apellido
     println (combinar)
 }*/
@@ -72,7 +72,7 @@ fun cumpleaños(): String {
 
 /*fun main (){
 
-    println(birthdayGreeting("julian"))
+    println(birthdayGreeting("JUAN"))
 }
 
 fun birthdayGreeting(name: String): String {
@@ -178,3 +178,4 @@ fun comparacion (valor:Int, valor2:Int):Boolean {
     val formula = valor < valor2
     return formula
 }*/
+
